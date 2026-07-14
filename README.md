@@ -1,7 +1,6 @@
 # Hi, I'm Khadija Arshad 
 
  Software Engineering Student — 6th Semester  
- Working toward: My first internship  
  Reach me at: khadija.arshad172@gmail.com  
 
 ---
